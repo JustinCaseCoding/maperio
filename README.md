@@ -1,3 +1,6 @@
+# Note
+This project was archived on dec. 24th 2026.
+It is old, does not work well and does only work on windows (which is bad for people who use linux, e.g. linux torvalds ): )
 # Maperio
 
 **Maperio** is a toolchain for the **VMFScript** block language: it translates
